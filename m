@@ -1,88 +1,94 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.222.180
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=23.83.216.40
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797314047;
-	b=auf9sIAThWtAKY8vufefeVZoPtXPq1Ty8y0Ctul1aRXGNjwgrM+i+vEHfrEWgkfL6IiP
-	 ZCPKOOwWu4VcBIhey8nHGwjZgZqx1i3myD0PfiUQpqG/2iRta1feyoE+I+YLeQW2QK/gx
-	 DaYBiIQjUaUlISdzjSQHV+2WsQGuPoW/+6XVthZO+rhAJoxzFbvFaIoH0VAyzzXlnPKzr
-	 GsvPY2TDDf0VujPqtfkBpmBKsnlGJv16YraS+mVI7fY/gWMzGLvRzs9pA0xhkaxbYVVpA
-	 DVkwC2PCViVKXjQQv/YcYVkUYllnHVDvMSKBbXDynvDbFHciLC2FimscpQY/1IgCkEQ==
+	t=1797622752;
+	b=Ni5LQT/LHRyN1vDRLMITZ3xbEiKR7TLuU8cHYoJUiXxq4rum0oOIS+1xZ0HQX7BrVGX9
+	 nKRZcDoru1oXKgL6G2pIrR/PNuOAJSCSnFhfZWN4UrEIKC2pTCRNVE8iMRC3mNdGcakcR
+	 bA21nP+hVqGzNZDvH5makpSmXfRrHGiTZ+DzX3wD/cui1W/rXyKiqMzuyG36cACn6FWhY
+	 1/ymvJ/HDS4o3jOSzeCe2UY5VYtDiOd6/zI2KLXNLG0keBpCFLp8ttXXhz8oyc8t/SLXS
+	 AWriRHMLMT7BQY/uuHkDs1LfyVOQZVii4cOgvm2n3jHxOEl1xmcDfk2JdGS0etutQaQ==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797314047;
-	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
-	 X-Gm-Message-State:X-Gm-Gg:X-Received:Received:Date:From:To:Subject:
-	 Message-ID:MIME-Version:Content-Type:Content-Transfer-Encoding;
-	bh=Q804foaL2LYh2xVspemHZk2DXPka9doJXQwWjvEIhR8=;
-	b=DgPLcsdA8JauP6FW2xFiaJYHd4R0kvfkOJZ+PeMyjoBPVUS9wXvTmHyV0Dy09FS93JMS
-	 WliNANTOaP0lwV+gaM+fhRtEc9iLXWi3rQenxSxOdtkEVsa1AAzxnAH45iVbVcZhA5ahJ
-	 42QBZ8FyjW8dkvaDadsZalZHTw0IiH9z41uUBGHgoB/sE4XoSAKO5N0c5mM4zmxHeEBut
-	 Vo4K14xrq9T09MVuFkIoBwZ6yJKIKJcC7KsOG8FckK4/6ezl16FNgeoeBQECDQ8BhqGby
-	 Yjz9L4bUCfeimNAwSX7kSTm2ua5o2KRfCG1Ah3eaP5XoNS1gW9j5Hq9DSOTN4FPQTVg==
+	a=rsa-sha256; c=relaxed/relaxed; t=1797622752;
+	h=DMARC-Filter:X-Sender-Id:Received:Received:X-Sender-Id:X-MC-Relay:
+	 X-MailChannels-SenderId:X-MailChannels-Auth-Id:X-Coil-Versed:
+	 X-MC-Loop-Signature:X-MC-Ingress-Time:Received:X-Hostinger-Mail-Ref:
+	 X-Hostinger-Mail-Id:Received:DKIM-Signature:X-CM-Analysis:X-AuthUser:
+	 X-CM-Envelope:Received:Date:From:To:Subject:Message-ID:MIME-Version:
+	 Content-Type:Content-Transfer-Encoding:In-Reply-To:References;
+	bh=74maFeUyufhVJWWR+JBqLvyWScfqP2ULIMtk6Ih9xF4=;
+	b=fLx+CgICqB62aj8eaawWaP4Yl9aAbZfvWNXU/6JQ96f4/gz+nIx/8Z3mdyEpFtxJah79
+	 MT6yarS2xqDIjO28W4JXsus4c6EDgghRz8o/A6fBYQ7TsuB2WrTIL/TIRnBpf1M/luqLl
+	 OeJOHUJYvY5Ad2vtV4TW/IXiIkvXvOcjJ2OXCQdWHFk9rsdDFubqOk5wor1BjZDRsBPex
+	 vzkKMnZvOf6cLyJoFTZiRkkvfpg0xXpkDsP43zqGvXd7p0KaTyqdeRHMDeo4hnaBzY/ZN
+	 ij9X8tk4ShjoY1WV7OsT0OXDCkZQl9jlYqgvZGA2ZbavjrW32wN+otZihf0qukx5UCw==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dmarc=pass header.from=gmail.com;
-	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=xDsLJTVV;
-	arc=none smtp.remote-ip=209.85.222.180
-Received: from mail-qk1-f180.google.com (mail-qk1-f180.google.com [209.85.222.180])
-	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
+	dmarc=pass header.from=thinkseo.io;
+	spf=pass smtp.mailfrom=thinkseo.io;
+	dkim=pass header.d=thinkseo.io header.i=@thinkseo.io header.a=rsa-sha256 header.s=hostingermail-a header.b=PtDT8ACB;
+	arc=none smtp.remote-ip=23.83.216.40
+Received: from cornsilk.pear.relay.mailchannels.net (cornsilk.pear.relay.mailchannels.net [23.83.216.40])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id AE282606A31D
-	for <linux-bcachefs@vger.kernel.org>; Tue, 15 Dec 2026 05:54:06 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org AE282606A31D
-Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EC105606A32D
+	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:11 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EC105606A32D
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=thinkseo.io
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=thinkseo.io
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=xDsLJTVV
-Received: by mail-qk1-f180.google.com with SMTP id af79cd13be357-94b0361b7cfso35269685a.3
-        for <linux-bcachefs@vger.kernel.org>; Mon, 14 Dec 2026 21:54:06 -0800 (PST)
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1797314046; x=1797918846; darn=vger.kernel.org;
-        h=content-transfer-encoding:content-type:mime-version:message-id
-         :subject:to:from:date:from:to:cc:subject:date:message-id:reply-to
-         :content-type;
-        bh=Q804foaL2LYh2xVspemHZk2DXPka9doJXQwWjvEIhR8=;
-        b=xDsLJTVV/eX4N8kNgeCLwgM7dhi40aEkiOOfJXl0pgbVV7AqTei49BgDb1qy5G+M6G
-         UKFSYdgicoo/fS5bEqeaJPGwUUTHuBjF9p5c93FRaNRp9wcuXOL1owKfsPNi/aVuQyWJ
-         ijPqPWCZjXVHQLSu8UxD9Dc3RaPhfHw3EX4uimoz6LQjprekaHC/fde8hLWJhoBEvnxY
-         +tS1fQmc86LiZIy+akhHR4eaH284SG/si93qdZZlDQVjzVKBuaO4bOi5KijQZHjEVJKD
-         2gPEHO6r5Kmf9kAl1L4nPTVaQEKi3u3FZ195K2g/Qsg2r0eIbubbq//FkgmtGoYeq2kW
-         Uwpw==
-X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1797314046; x=1797918846;
-        h=content-transfer-encoding:content-type:mime-version:message-id
-         :subject:to:from:date:x-gm-gg:x-gm-message-state:from:to:cc:subject
-         :date:message-id:reply-to:content-type;
-        bh=Q804foaL2LYh2xVspemHZk2DXPka9doJXQwWjvEIhR8=;
-        b=S3C1cZ+Sh08iFi0JNgnomd0X/sCOYUD6eo8gJW0rvbEfDhmaXcVeA0pcWekJ1pU+H+
-         fTisJymL3Yl1I9y7ywZaqutEzpiDobKkf1+cwkTkw1QwP7k/j5ibnEJWmllNxlqqVpls
-         LbLbp89FM4HYb64cJ3uEjR3DvV6kCSjVFlOg5vcb1HJl58BV2ooQShaKVrEAdwWLcjI1
-         N+4dhbjFa0TuCewvd/nelX1wcPkrLsTP96aMafzZuWVBxOUP9qZQkE5Dm16rU0QPB3GU
-         l31OWiQ9QJL3/8PJpIn1zlrC/1sOqytpWRJOIYwNDEdP/HiHoaRut1YSNW75IUzYg2uX
-         YMkA==
-X-Gm-Message-State: APuU4Z+QXdaXffepmf0cZjwsvRDFtym26/z5oxvJwzxv6FLf7De4dONz
-	q/mzGMweWnqhzWHYWAear38VAF+j4yuXuen4L1gUcpPaXW5Kfke5TsUxN+23opGM0rI=
-X-Gm-Gg: AZFdTZdaN8CvfiuA17Cf56FDkiaeKcD1BMIgr/O10vdjbb/vgQPIuOO9p2Oop3fDjeI
-	1pzvG5CHrN/Fd2LNYFX7oWknoWAL7NWdKBjroxgjvZarDmCwwg3ZGrP/KUsXlbSxjA6eAwnr+5A
-	nrMYThazvz1pcf41FsiBDyoIqgXeR3BtVh0r5pNil83KVy+BbntGZLrUgVyeBPckli3RWLp05IF
-	MknDcVI3ZijD4CdkbZyYm+k8ll6HI3tzpT6EiG93SxgZ8uvwHMLZN13ZYix9GnUAq0rh56zvmiY
-	r2dS2sljFJjiRpk+pg813nE3sTlFBbr/9I5uSQ8TpnxzFI+W1j9E0FiwImOwRQhZ3GBHZyYoPjP
-	s+ALfkrown4SyNuZZKZQucBUl9b4qhyMVnyYcjdGFKhVft4HlPxxmVkhA0rQukB9y/Fs/1NIpXQ
-	mYqcXBpD29hsBWn+02ZO5JkKzPirF4ay6RakKzKkh6W/66xhnfRLljE+ZRc6OThOja3stjmsI0a
-	ya3b1kM1JPUYcxDhvRQzx0vLZ1dMpQHrNbyf7S/SHX82ZK+chP8hBiPrs7MIKWkdqNdFkzlEvNM
-	dVLeuq/mVjIe4ONpe2jk/zKQjs2hXiaBfZQ93SuH8jVwW5LFEYhRkL18HnvhmKe7oclK53TJgUv
-	HqYTJO64UwEY4Y3JeTB3SiXPqz0kGF7E=
-X-Received: by 2002:ac8:5988:0:b0:55e:98be:da8f with SMTP id d75a77b69052e-56032022fe7mr13223391cf.17.1797314045476;
-        Mon, 14 Dec 2026 21:54:05 -0800 (PST)
-Received: from gmail.com ([2a02:4780:2b:1671:0:211d:dc44:1])
-        by smtp.gmail.com with ESMTPSA id d75a77b69052e-5603317a504sm4163691cf.16.2026.12.14.21.54.04
-        for <linux-bcachefs@vger.kernel.org>
-        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Mon, 14 Dec 2026 21:54:04 -0800 (PST)
-Date: Tue, 15 Dec 2026 10:54:02 +0500
-From: "logan" <logannmitchellseo@gmail.com>
+	dkim=pass (2048-bit key, unprotected) header.d=thinkseo.io header.i=@thinkseo.io header.a=rsa-sha256 header.s=hostingermail-a header.b=PtDT8ACB
+X-Sender-Id: hostingeremail|x-authuser|ferdinand@thinkseo.io
+Received: from relay.mailchannels.net (localhost [127.0.0.1])
+	by relay.mailchannels.net (Postfix) with ESMTP id E7F2C4C1E6F
+	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:03 +0000 (UTC)
+Received: from fir8.relay.mail.hostinger.com (100-100-16-211.trex-nlb.outbound.svc.cluster.local [100.100.16.211])
+	(Authenticated sender: hostingeremail)
+	by relay.mailchannels.net (Postfix) with ESMTPA id 74C714C1E89
+	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:03 +0000 (UTC)
+X-Sender-Id: hostingeremail|x-authuser|ferdinand@thinkseo.io
+X-MC-Relay: Good
+X-MailChannels-SenderId: hostingeremail|x-authuser|ferdinand@thinkseo.io
+X-MailChannels-Auth-Id: hostingeremail
+X-Coil-Versed: 56a7234d2aa38714_1797622743827_2780058842
+X-MC-Loop-Signature: 1797622743827:3684767665
+X-MC-Ingress-Time: 1797622743827
+Received: from fir8.relay.mail.hostinger.com (fir8.relay.mail.hostinger.com
+ [148.222.54.66])
+	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384)
+	by 100.100.16.211 (trex/8.0.2);
+	Fri, 18 Dec 2026 19:39:03 +0000
+X-Hostinger-Mail-Ref: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoibGludXgtYmNhY2hlZnNAdmdlci5rZXJuZWwub3J
+	nIiwidGVuYW50IjoiZmVyZGluYW5kPXRoaW5rc2VvLmlvIiwieF9jdXN0b21lciI6ImZlcmRpbm
+	FuZEB0aGlua3Nlby5pbyJ9
+X-Hostinger-Mail-Id: addfaa1ffb1a11f1a912bc2411341cb3
+Received: from smtp.hostinger.com (2a02:4780:8:1075:0:3533:8078:1)
+  by smtp.hostinger.com (KumoMTA 2606:4700:90:0:f225:a1af:129b:4ba1) 
+  with ESMTPSA (TLSv1_3:TLS13_AES_256_GCM_SHA384)  id addfaa1ffb1a11f1a912bc2411341cb3 for <linux-bcachefs@vger.kernel.org>;
+  Fri, 18 Dec 2026 19:39:03 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=thinkseo.io;
+	s=hostingermail-a; t=1797622742;
+	h=from:from:reply-to:subject:subject:date:date:message-id:message-id:
+	 to:to:cc:mime-version:mime-version:content-type:content-type:
+	 content-transfer-encoding:content-transfer-encoding:
+	 in-reply-to:in-reply-to:references:references;
+	bh=74maFeUyufhVJWWR+JBqLvyWScfqP2ULIMtk6Ih9xF4=;
+	b=PtDT8ACBPaWHVQ6JS8Tfz7TGtOotwP7OYrO0IK12V/Z/H+xwf0xxjIsbx9Dr7F+Oj1Lzst
+	4W85NelNJvwxh4xCPqzS6N2ec7NQsIdqQiv00nCQl+tU1PdIzPiTqxcWVEBDup1tSgnSkB
+	ne8LbO2hjODO7xe35Hbu92KeN4tMlwxOnlHCF/pF1mcbOhUi0EtqPN33498W2W0wirlQHG
+	/3maCG4EXBzCQcvH8RkR4nQoUGgfHcymaaAgkmW+ceXZ9hnKcwteTZU/FWFRWaeaauddLU
+	9dHDkkmZrRWKKEmx3bpqq5l3YdmQAgC+up1j+aamULm1M8Bi6tp3s01FC03Ttg==
+X-CM-Analysis: v=2.4 cv=PJpd+uqC c=1 sm=1 tr=0 ts=6b258bd6 a=wtleEq5BSjpkourmtxrmmA==:617 a=xqWC_Br6kY4A:10 a=IkcTkHD0fZMA:10 a=pUM-KoujPXoA:10 a=Ga1jfUhhnbayNjzZ4ucA:9 a=QEXdDO2ut3YA:10 a=RADZSm3owst0GkL05-i7:22
+X-AuthUser: ferdinand@thinkseo.io
+X-CM-Envelope: MS4xfHXTwgPyPcFy2+zo6VLh1oMAuVocAZZt4xDsxdFERCSmcifP+x/VB3KIOP8RPPHEfoPiNZoRYvkUWBVxqywBzR3jvDgvEs569cn8LOmt/jVr546W1vQ9 M5DrRlF3Mu8Gjf0OrFfjf1BIQs98GlU9Pce4kMdOZK4t7LM7F8TMTBr20lKuNAEZIeAmE6I4LP/Ihw9wfbRYI78OsOPDywpyTmj12ClaTqJMoxt8fTJwWNN6 FGYBd2iuVhs+vb3Z+JcUPA==
+Received: from thinkseo.io ([2a02:4780:8:1075:0:3533:8078:1])
+	by smtp.hostinger.com with ESMTPSA
+	id CJR8KNaLJWstSDUABx3Hxg
+	(envelope-from <ferdinand@thinkseo.io>)
+	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:02 +0000
+Date: Sat, 19 Dec 2026 00:39:02 +0500
+From: "Ferdinand" <ferdinand@thinkseo.io>
 To: <linux-bcachefs@vger.kernel.org>
-Subject: A few quality blogs for your clients
-Message-ID: <0a1d08e71cb536e5b1c39879@gmail.com>
+Subject: Re: Backlinks that fit your business
+Message-ID: <10c462497dce38e4ce220ffe@thinkseo.io>
 X-Mailing-List: linux-bcachefs@vger.kernel.org
 List-Id: <linux-bcachefs.vger.kernel.org>
 List-Post: <mailto:linux-bcachefs@vger.kernel.org>
@@ -94,23 +100,7 @@ Precedence: list
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
+In-Reply-To: <aa1587d583626a930569f6e7@thinkseo.io>
+References: <aa1587d583626a930569f6e7@thinkseo.io>
 
-Hello,
-
-How are you? I am logan, and I specialize in SEO outreach. We work with businesses to ensure visibility through ethical link building strategies.
-
-Website | Monthly traffic
-grandprix247.com | 23.4K
-efdeportes.com | 36.7K
-thecoinrepublic.com | 2.3K
-womanaroundtown.com | 6.3K
-the360mag.com | 12.9K
-officepoolstop.com | 26.8K
-constructionplacements.com | 17.6K
-thecontentauthority.com | 15.2K
-esciclismo.com | 125.9K
-
-Do you handle link building in-house or with a partner?
-
-Looking forward to your reply,
-logan
+Greetings, a quick follow-up on my message from a few days ago. Are new backlinks on your list for this quarter?
