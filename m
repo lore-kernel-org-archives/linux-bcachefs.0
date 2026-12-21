@@ -1,93 +1,93 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=23.83.217.12
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=23.83.220.14
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797860896;
-	b=EjcpNHMzz8TUGQ450MlGAx1VdafyFqQmHOr9DBjPLW+FQNzoeCi1y6j7ysz0TrzFgQq3
-	 hQzt73Sba1ri6pBrDlvVb/N0xgNOmF1KNW1vUOpDjTzSZ4cAvx8EXIqgb7O1Mh6qMIaEG
-	 4ii+jRX0oswM/JqHH/qFjB64QsOZArx7jABpBtVK8w7ZKWCoKQF0ZD4iQJZ4j79MrCWWP
-	 6ZDmg7JcwERtCgiVy93pOpyae3f2y+dzH8ZhcTOzt65hOAiFSnu/VaJzE/9X191gzI4kb
-	 cRM6ufXfG1zV9mfSdW82KTjG1NRJwkx1BYJnGL+1CsRtsPqR94Cr9P8CZaGz52cSKSg==
+	t=1797869580;
+	b=zpwGDJzeDnGtFVgpOHrQDyGumegqNSpKlvjejWGzOGOVTYewdUrYK5cYIhG+ZUpEfIQ8
+	 d77LYmLCh8/nMn5KIMAiklAAYgfuu1emkmRwcH38yJIEH9kAaBeszD4J6IcVB7PTwCf8H
+	 Cg5xwPvsfH4jsMJx1W/dX9AGTJ9whBp9t5vJqB7TeB0gcgYOa3w/O13+59LiALcQKc/aA
+	 y9atHhPVAw+oA9vuiUkA7wLFafVIheVIkd8673DSojMrye3CVw6/gde8v0HUgoKZXEU+w
+	 +YhjhNEYGZl85WoC2GtTmGh0wQ3l+bONAvRzgB4tgp6Ylh8szoSdRG5w0cCgSk47W1Q==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797860896;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797869580;
 	h=DMARC-Filter:X-Sender-Id:Received:Received:X-Sender-Id:X-MC-Relay:
-	 X-MailChannels-SenderId:X-MailChannels-Auth-Id:X-Eight-Versed:
+	 X-MailChannels-SenderId:X-MailChannels-Auth-Id:X-Chemical-Abaft:
 	 X-MC-Loop-Signature:X-MC-Ingress-Time:Received:X-Hostinger-Mail-Ref:
-	 X-Hostinger-Mail-Id:Received:DKIM-Signature:X-CM-Analysis:
-	 X-CM-Envelope:X-AuthUser:Received:Date:From:To:Subject:Message-ID:
-	 MIME-Version:Content-Type:Content-Transfer-Encoding;
-	bh=pGAq6OdGyxo9EoHel7recHmBKjxtl+MoxbpzEPNoiuA=;
-	b=FR7HytTkQtwKSanFNZ0dyFfClVAP0/vRKOIM4QyywUrkWq/8S+4E5i/3lhRYzf3NHlBd
-	 CRJYliv+Il+KfLCsgy+Qtc3sFyJUlr6HaBN0RJzk2uv3o6JD/AAlyybOFqR2f5zSLJ3v9
-	 /u/OJYZEGZlU1s6olum7YhyWH6YOo6h8KJRt2VsjmX2jrjzCToLI0SS2TbC0pEvXrpq9P
-	 p98JAC+cbwKhYmXesl1xgHQ33OX17UeUwQAHv25zCSKRqC/D4l4T3DmP+9hOnAVQvk3Rh
-	 25CMbSKS50uBSzNLrrBm+Hs+CIqlw6OZygyUwXARDD+pV6AjToIyh1a7Ce2xLjgQo5g==
+	 X-Hostinger-Mail-Id:Received:DKIM-Signature:X-CM-Envelope:X-AuthUser:
+	 X-CM-Analysis:Received:Date:From:To:Subject:Message-ID:MIME-Version:
+	 Content-Type:Content-Transfer-Encoding;
+	bh=OKGHPuSrQhJt9LHaM9G9S70IQPGUwgxS8PgLZTPdICM=;
+	b=mSSJyvU/st79ypnAVKys/RNv1l2DNRgmoB+F2kybWXAu8746JSI5OGveDBy8VxfcBOdC
+	 OcloCex20VtzLuuR19sp6RhhTqEoIgoYK/Q39C28LsD66072MQnf4kZU8dqksNUxNqgkw
+	 77+fxTVgOpzR5UUExnj9OJddVw+cRfGVSx4GoOaZ7vyZrd3+QE15wUEbSObMLBwtQ7GQa
+	 j4BJhYyRZJ0tKcAk89tfOLdKCOFWUQ1Sexgc+RgAddPoww3kkUb1fJ9/KFNyXLK/4vOym
+	 y7uePjvHi8ymNvN//21cydrICaiBK1U1LD3GRsdtSwZTAzp64a/ZuhmhfPadhaB2Chw==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dmarc=pass header.from=nexusgear.store;
-	spf=pass smtp.mailfrom=nexusgear.store;
-	dkim=pass header.d=nexusgear.store header.i=@nexusgear.store header.a=rsa-sha256 header.s=hostingermail-a header.b=eI5jJzgB;
-	arc=none smtp.remote-ip=23.83.217.12
-Received: from basenji.banana.relay.mailchannels.net (basenji.banana.relay.mailchannels.net [23.83.217.12])
+	dmarc=pass header.from=ibnewz.com;
+	spf=pass smtp.mailfrom=ibnewz.com;
+	dkim=pass header.d=ibnewz.com header.i=@ibnewz.com header.a=rsa-sha256 header.s=hostingermail-a header.b=lD8IWROy;
+	arc=none smtp.remote-ip=23.83.220.14
+Received: from bee.yew.relay.mailchannels.net (bee.yew.relay.mailchannels.net [23.83.220.14])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EAF5C606A31A
-	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:15 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EAF5C606A31A
-Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=nexusgear.store
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=nexusgear.store
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 6DBEC606A31A
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 16:12:59 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 6DBEC606A31A
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=ibnewz.com
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=ibnewz.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key, unprotected) header.d=nexusgear.store header.i=@nexusgear.store header.a=rsa-sha256 header.s=hostingermail-a header.b=eI5jJzgB
-X-Sender-Id: hostingeremail|x-authuser|elena@nexusgear.store
+	dkim=pass (2048-bit key, unprotected) header.d=ibnewz.com header.i=@ibnewz.com header.a=rsa-sha256 header.s=hostingermail-a header.b=lD8IWROy
+X-Sender-Id: hostingeremail|x-authuser|jonathan@ibnewz.com
 Received: from relay.mailchannels.net (localhost [127.0.0.1])
-	by relay.mailchannels.net (Postfix) with ESMTP id 372E9463912
-	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:09 +0000 (UTC)
-Received: from fir5.relay.mail.hostinger.com (100-100-223-220.trex-nlb.outbound.svc.cluster.local [100.100.223.220])
+	by relay.mailchannels.net (Postfix) with ESMTP id 9D22F4C0F48
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 16:12:52 +0000 (UTC)
+Received: from fir7.relay.mail.hostinger.com (100-100-243-113.trex-nlb.outbound.svc.cluster.local [100.100.243.113])
 	(Authenticated sender: hostingeremail)
-	by relay.mailchannels.net (Postfix) with ESMTPA id 8B2684635D4
-	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:04 +0000 (UTC)
-X-Sender-Id: hostingeremail|x-authuser|elena@nexusgear.store
-X-MC-Relay: Bad
-X-MailChannels-SenderId: hostingeremail|x-authuser|elena@nexusgear.store
+	by relay.mailchannels.net (Postfix) with ESMTPA id 2D5CA4C2590
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 16:12:52 +0000 (UTC)
+X-Sender-Id: hostingeremail|x-authuser|jonathan@ibnewz.com
+X-MC-Relay: Good
+X-MailChannels-SenderId: hostingeremail|x-authuser|jonathan@ibnewz.com
 X-MailChannels-Auth-Id: hostingeremail
-X-Eight-Versed: 51f2bd02562008fd_1797860889090_1403533197
-X-MC-Loop-Signature: 1797860889090:2739863702
-X-MC-Ingress-Time: 1797860889089
-Received: from fir5.relay.mail.hostinger.com (fir5.relay.mail.hostinger.com
- [148.222.54.67])
+X-Chemical-Abaft: 77906fe938f8625d_1797869572548_129176755
+X-MC-Loop-Signature: 1797869572548:2461604605
+X-MC-Ingress-Time: 1797869572548
+Received: from fir7.relay.mail.hostinger.com (fir7.relay.mail.hostinger.com
+ [148.222.54.71])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384)
-	by 100.100.223.220 (trex/8.0.2);
-	Mon, 21 Dec 2026 13:48:09 +0000
+	by 100.100.243.113 (trex/8.0.2);
+	Mon, 21 Dec 2026 16:12:52 +0000
 X-Hostinger-Mail-Ref: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoibGludXgtYmNhY2hlZnNAdmdlci5rZXJuZWwub3J
-	nIiwidGVuYW50IjoiZWxlbmE9bmV4dXNnZWFyLnN0b3JlIiwieF9jdXN0b21lciI6ImVsZW5hQG
-	5leHVzZ2Vhci5zdG9yZSJ9
-X-Hostinger-Mail-Id: 23fca955fd4511f191a1bc24118fd0c1
-Received: from smtp.hostinger.com (157.173.214.74)
-  by smtp.hostinger.com (KumoMTA 172.65.255.143) 
-  with ESMTPSA (TLSv1_3:TLS13_AES_256_GCM_SHA384)  id 23fca955fd4511f191a1bc24118fd0c1 for <linux-bcachefs@vger.kernel.org>;
-  Mon, 21 Dec 2026 13:48:02 +0000
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=nexusgear.store;
-	s=hostingermail-a; t=1797860882;
+	nIiwidGVuYW50Ijoiam9uYXRoYW49aWJuZXd6LmNvbSIsInhfY3VzdG9tZXIiOiJqb25hdGhhbk
+	BpYm5ld3ouY29tIn0=
+X-Hostinger-Mail-Id: 5e60b65efd5911f19222bc2411e4c8c0
+Received: from smtp.hostinger.com (2a02:4780:3f:2215:0:3a20:8efd:1)
+  by smtp.hostinger.com (KumoMTA 2606:4700:90:0:f225:a1af:129b:4ba1) 
+  with ESMTPSA (TLSv1_3:TLS13_AES_256_GCM_SHA384)  id 5e60b65efd5911f19222bc2411e4c8c0 for <linux-bcachefs@vger.kernel.org>;
+  Mon, 21 Dec 2026 16:12:50 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ibnewz.com;
+	s=hostingermail-a; t=1797869570;
 	h=from:from:reply-to:subject:subject:date:date:message-id:message-id:
 	 to:to:cc:mime-version:mime-version:content-type:content-type:
 	 content-transfer-encoding:content-transfer-encoding;
-	bh=pGAq6OdGyxo9EoHel7recHmBKjxtl+MoxbpzEPNoiuA=;
-	b=eI5jJzgByj9mon5b2eZwVXJfJFVEeANwhxZey7KIeDFcB8RpgbxMhQi8oCwga9fF0/+YkX
-	niu03eyJfNCySykvbqoSaG87mIqF3LRzhYqTSi0LpGicHxnE2xP7Y1CX7VwYk8kyGdXQob
-	dgVcq0VhVg44a24HfLNX8rY5TexMX2ik8x8SXoYdNsifokEO0S9N6J+5+H0HXBUlMw6ax6
-	3DWTDxsedoIb3LD05KbzSZ8+i0KDEdgVKUHvObK4AOCW0djVfH58/irx0aYgcDiVXYkLee
-	+PI/Dk3dYxXhJimR2hgvbrUzWnt5VY7mEv0hrzfgTcgC8GF4KAvn3TT8FcIk2A==
-X-CM-Analysis: v=2.4 cv=UdEDS7SN c=1 sm=1 tr=0 ts=6b292e12 a=TtGIKPysL77gqJQJ0e84vw==:117 a=TtGIKPysL77gqJQJ0e84vw==:17 a=IkcTkHD0fZMA:10 a=MKtGQD3n3ToA:10 a=1oJP67jkp3AA:10 a=pUM-KoujPXoA:10 a=FoDdMNdIs_lZnOtG544A:9 a=QEXdDO2ut3YA:10 a=8dAQxJnoOW4F4MkB_T0P:22 a=NWVoK91CQySWRX1oVYDe:22
-X-CM-Envelope: MS4xfDkPGxyGBgPEcIh9+Zw4DPo1mEcQMRIQAwNB5n+JD/y2T9FQOvc16ZmZUNWHnqdVdW1OSC33LNv5shdauMi3CF3dmKof4kEnWhjjP4lTt3cvI/UJZeHh Bitqx7sh5/CuT+b6FDEStoeBf2IUxFoRKa3bhcZmTh4EkjCKfWU6WJVcUcQou4/LFlpgDq7clcJyHs6It7l4TUIsddMCt/P8+CE=
-X-AuthUser: elena@nexusgear.store
-Received: from nexusgear.store ([157.173.214.74])
+	bh=OKGHPuSrQhJt9LHaM9G9S70IQPGUwgxS8PgLZTPdICM=;
+	b=lD8IWROySM9rO+vcOng7iDbbBhKJUfq7JRl/TOo2tCstMMBvp6rgDujBSe6APRJaXK4IAp
+	PWBB9X8NRH5mazy+/VaCXF5FGYjMaUcsLR7FAGFnPwEUhugF5a7zgF7gM96zX8ezQ/6oqJ
+	HsZwkeV++6KNsn5mL/yg8ILmhTctBo/v73ajYDpVtHrHOg8SM7yZJnQGpfjXhTpt22B3yg
+	wVnCY1Si+LGZQtnWHphouIvd2uGpsLcMFQP2ue0glD5DzRRnzUJVVqt09/NRf14UrhT9xL
+	0o554pxBpUPhxMiNAit5KvcYHhunMIEqLSMOxHTCj/LplM5pdp9pWrWVyAxlCA==
+X-CM-Envelope: MS4xfNcDttxl514ov/BDDAsveDCtmH/ndgIldQuoFqknZ0DLC6kgdNp6WzlNJc+wT74LZlG5Jjmcu1u3N5RQFLXFLLprl53DQhoEfxzHkHTNWZZSSrGqZKv9 ioyMoTEGB8JTlGRtoygvMlOn9Gu7vHzTg/9QqtUOcwRRrxuyAeyTXEn6lvno+Vn1mirn3n6lYiQTkIqsGMY90Q8QIdrhGX/uGyEQH1b8eNxksrWfV1dL2WTE Hp4W6n1/25I24HkXImVZIg==
+X-AuthUser: jonathan@ibnewz.com
+X-CM-Analysis: v=2.4 cv=LrzAyWdc c=1 sm=1 tr=0 ts=6b295002 a=2Vc2bAaLYPlkY1pccFBv+Q==:617 a=xqWC_Br6kY4A:10 a=IkcTkHD0fZMA:10 a=pUM-KoujPXoA:10 a=_gPhr2Cal9HeobGJ6ZQA:9 a=QEXdDO2ut3YA:10 a=RADZSm3owst0GkL05-i7:22
+Received: from ibnewz.com ([2a02:4780:3f:2215:0:3a20:8efd:1])
 	by smtp.hostinger.com with ESMTPSA
-	id wDwCCxEuKWu4OCIAuhox3Q:T2
-	(envelope-from <elena@nexusgear.store>)
-	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:01 +0000
-Date: Mon, 21 Dec 2026 18:48:00 +0500
-From: "Elena" <elena@nexusgear.store>
+	id sKQzLAFQKWt+ECEAQpzSiA:T2
+	(envelope-from <jonathan@ibnewz.com>)
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 16:12:50 +0000
+Date: Mon, 21 Dec 2026 21:12:49 +0500
+From: "Jonathan" <jonathan@ibnewz.com>
 To: <linux-bcachefs@vger.kernel.org>
-Subject: Planning publisher placements for your service pages?
-Message-ID: <84c828842593976ba8d563a4@nexusgear.store>
+Subject: Your Next Guest Posting Partner
+Message-ID: <4aed53cb3b0279615fa0adb6@ibnewz.com>
 X-Mailing-List: linux-bcachefs@vger.kernel.org
 List-Id: <linux-bcachefs.vger.kernel.org>
 List-Post: <mailto:linux-bcachefs@vger.kernel.org>
@@ -100,11 +100,14 @@ MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
 
-Good day,
+Hello,
 
-My name is Elena from Nexusgear Store. We provide link building services tailored to specific requirements.
+If you're outsourcing guest posting or link-building activities, I'd love to be considered as a publishing partner.
 
-Could you share what your current link building needs are regarding niche, volume and budget range?
+I offer placements on quality websites across AI, SaaS, technology, and business niches.
 
-Talk soon,
-Elena
+I focus on providing relevant websites, transparent pricing, and smooth publishing coordination.
+
+Can I share my current inventory?
+
+Best
