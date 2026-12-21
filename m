@@ -1,94 +1,93 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=23.83.216.40
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=23.83.217.12
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797622752;
-	b=Ni5LQT/LHRyN1vDRLMITZ3xbEiKR7TLuU8cHYoJUiXxq4rum0oOIS+1xZ0HQX7BrVGX9
-	 nKRZcDoru1oXKgL6G2pIrR/PNuOAJSCSnFhfZWN4UrEIKC2pTCRNVE8iMRC3mNdGcakcR
-	 bA21nP+hVqGzNZDvH5makpSmXfRrHGiTZ+DzX3wD/cui1W/rXyKiqMzuyG36cACn6FWhY
-	 1/ymvJ/HDS4o3jOSzeCe2UY5VYtDiOd6/zI2KLXNLG0keBpCFLp8ttXXhz8oyc8t/SLXS
-	 AWriRHMLMT7BQY/uuHkDs1LfyVOQZVii4cOgvm2n3jHxOEl1xmcDfk2JdGS0etutQaQ==
+	t=1797860896;
+	b=EjcpNHMzz8TUGQ450MlGAx1VdafyFqQmHOr9DBjPLW+FQNzoeCi1y6j7ysz0TrzFgQq3
+	 hQzt73Sba1ri6pBrDlvVb/N0xgNOmF1KNW1vUOpDjTzSZ4cAvx8EXIqgb7O1Mh6qMIaEG
+	 4ii+jRX0oswM/JqHH/qFjB64QsOZArx7jABpBtVK8w7ZKWCoKQF0ZD4iQJZ4j79MrCWWP
+	 6ZDmg7JcwERtCgiVy93pOpyae3f2y+dzH8ZhcTOzt65hOAiFSnu/VaJzE/9X191gzI4kb
+	 cRM6ufXfG1zV9mfSdW82KTjG1NRJwkx1BYJnGL+1CsRtsPqR94Cr9P8CZaGz52cSKSg==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797622752;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797860896;
 	h=DMARC-Filter:X-Sender-Id:Received:Received:X-Sender-Id:X-MC-Relay:
-	 X-MailChannels-SenderId:X-MailChannels-Auth-Id:X-Coil-Versed:
+	 X-MailChannels-SenderId:X-MailChannels-Auth-Id:X-Eight-Versed:
 	 X-MC-Loop-Signature:X-MC-Ingress-Time:Received:X-Hostinger-Mail-Ref:
-	 X-Hostinger-Mail-Id:Received:DKIM-Signature:X-CM-Analysis:X-AuthUser:
-	 X-CM-Envelope:Received:Date:From:To:Subject:Message-ID:MIME-Version:
-	 Content-Type:Content-Transfer-Encoding:In-Reply-To:References;
-	bh=74maFeUyufhVJWWR+JBqLvyWScfqP2ULIMtk6Ih9xF4=;
-	b=fLx+CgICqB62aj8eaawWaP4Yl9aAbZfvWNXU/6JQ96f4/gz+nIx/8Z3mdyEpFtxJah79
-	 MT6yarS2xqDIjO28W4JXsus4c6EDgghRz8o/A6fBYQ7TsuB2WrTIL/TIRnBpf1M/luqLl
-	 OeJOHUJYvY5Ad2vtV4TW/IXiIkvXvOcjJ2OXCQdWHFk9rsdDFubqOk5wor1BjZDRsBPex
-	 vzkKMnZvOf6cLyJoFTZiRkkvfpg0xXpkDsP43zqGvXd7p0KaTyqdeRHMDeo4hnaBzY/ZN
-	 ij9X8tk4ShjoY1WV7OsT0OXDCkZQl9jlYqgvZGA2ZbavjrW32wN+otZihf0qukx5UCw==
+	 X-Hostinger-Mail-Id:Received:DKIM-Signature:X-CM-Analysis:
+	 X-CM-Envelope:X-AuthUser:Received:Date:From:To:Subject:Message-ID:
+	 MIME-Version:Content-Type:Content-Transfer-Encoding;
+	bh=pGAq6OdGyxo9EoHel7recHmBKjxtl+MoxbpzEPNoiuA=;
+	b=FR7HytTkQtwKSanFNZ0dyFfClVAP0/vRKOIM4QyywUrkWq/8S+4E5i/3lhRYzf3NHlBd
+	 CRJYliv+Il+KfLCsgy+Qtc3sFyJUlr6HaBN0RJzk2uv3o6JD/AAlyybOFqR2f5zSLJ3v9
+	 /u/OJYZEGZlU1s6olum7YhyWH6YOo6h8KJRt2VsjmX2jrjzCToLI0SS2TbC0pEvXrpq9P
+	 p98JAC+cbwKhYmXesl1xgHQ33OX17UeUwQAHv25zCSKRqC/D4l4T3DmP+9hOnAVQvk3Rh
+	 25CMbSKS50uBSzNLrrBm+Hs+CIqlw6OZygyUwXARDD+pV6AjToIyh1a7Ce2xLjgQo5g==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
-	dmarc=pass header.from=thinkseo.io;
-	spf=pass smtp.mailfrom=thinkseo.io;
-	dkim=pass header.d=thinkseo.io header.i=@thinkseo.io header.a=rsa-sha256 header.s=hostingermail-a header.b=PtDT8ACB;
-	arc=none smtp.remote-ip=23.83.216.40
-Received: from cornsilk.pear.relay.mailchannels.net (cornsilk.pear.relay.mailchannels.net [23.83.216.40])
+	dmarc=pass header.from=nexusgear.store;
+	spf=pass smtp.mailfrom=nexusgear.store;
+	dkim=pass header.d=nexusgear.store header.i=@nexusgear.store header.a=rsa-sha256 header.s=hostingermail-a header.b=eI5jJzgB;
+	arc=none smtp.remote-ip=23.83.217.12
+Received: from basenji.banana.relay.mailchannels.net (basenji.banana.relay.mailchannels.net [23.83.217.12])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EC105606A32D
-	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:11 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EC105606A32D
-Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=thinkseo.io
-Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=thinkseo.io
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id EAF5C606A31A
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:15 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org EAF5C606A31A
+Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=nexusgear.store
+Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=nexusgear.store
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key, unprotected) header.d=thinkseo.io header.i=@thinkseo.io header.a=rsa-sha256 header.s=hostingermail-a header.b=PtDT8ACB
-X-Sender-Id: hostingeremail|x-authuser|ferdinand@thinkseo.io
+	dkim=pass (2048-bit key, unprotected) header.d=nexusgear.store header.i=@nexusgear.store header.a=rsa-sha256 header.s=hostingermail-a header.b=eI5jJzgB
+X-Sender-Id: hostingeremail|x-authuser|elena@nexusgear.store
 Received: from relay.mailchannels.net (localhost [127.0.0.1])
-	by relay.mailchannels.net (Postfix) with ESMTP id E7F2C4C1E6F
-	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:03 +0000 (UTC)
-Received: from fir8.relay.mail.hostinger.com (100-100-16-211.trex-nlb.outbound.svc.cluster.local [100.100.16.211])
+	by relay.mailchannels.net (Postfix) with ESMTP id 372E9463912
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:09 +0000 (UTC)
+Received: from fir5.relay.mail.hostinger.com (100-100-223-220.trex-nlb.outbound.svc.cluster.local [100.100.223.220])
 	(Authenticated sender: hostingeremail)
-	by relay.mailchannels.net (Postfix) with ESMTPA id 74C714C1E89
-	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:03 +0000 (UTC)
-X-Sender-Id: hostingeremail|x-authuser|ferdinand@thinkseo.io
-X-MC-Relay: Good
-X-MailChannels-SenderId: hostingeremail|x-authuser|ferdinand@thinkseo.io
+	by relay.mailchannels.net (Postfix) with ESMTPA id 8B2684635D4
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:04 +0000 (UTC)
+X-Sender-Id: hostingeremail|x-authuser|elena@nexusgear.store
+X-MC-Relay: Bad
+X-MailChannels-SenderId: hostingeremail|x-authuser|elena@nexusgear.store
 X-MailChannels-Auth-Id: hostingeremail
-X-Coil-Versed: 56a7234d2aa38714_1797622743827_2780058842
-X-MC-Loop-Signature: 1797622743827:3684767665
-X-MC-Ingress-Time: 1797622743827
-Received: from fir8.relay.mail.hostinger.com (fir8.relay.mail.hostinger.com
- [148.222.54.66])
+X-Eight-Versed: 51f2bd02562008fd_1797860889090_1403533197
+X-MC-Loop-Signature: 1797860889090:2739863702
+X-MC-Ingress-Time: 1797860889089
+Received: from fir5.relay.mail.hostinger.com (fir5.relay.mail.hostinger.com
+ [148.222.54.67])
 	(using TLSv1.3 with cipher TLS_AES_256_GCM_SHA384)
-	by 100.100.16.211 (trex/8.0.2);
-	Fri, 18 Dec 2026 19:39:03 +0000
+	by 100.100.223.220 (trex/8.0.2);
+	Mon, 21 Dec 2026 13:48:09 +0000
 X-Hostinger-Mail-Ref: eyJfQF8iOiJcXF8vIiwicmVjaXBpZW50IjoibGludXgtYmNhY2hlZnNAdmdlci5rZXJuZWwub3J
-	nIiwidGVuYW50IjoiZmVyZGluYW5kPXRoaW5rc2VvLmlvIiwieF9jdXN0b21lciI6ImZlcmRpbm
-	FuZEB0aGlua3Nlby5pbyJ9
-X-Hostinger-Mail-Id: addfaa1ffb1a11f1a912bc2411341cb3
-Received: from smtp.hostinger.com (2a02:4780:8:1075:0:3533:8078:1)
-  by smtp.hostinger.com (KumoMTA 2606:4700:90:0:f225:a1af:129b:4ba1) 
-  with ESMTPSA (TLSv1_3:TLS13_AES_256_GCM_SHA384)  id addfaa1ffb1a11f1a912bc2411341cb3 for <linux-bcachefs@vger.kernel.org>;
-  Fri, 18 Dec 2026 19:39:03 +0000
-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=thinkseo.io;
-	s=hostingermail-a; t=1797622742;
+	nIiwidGVuYW50IjoiZWxlbmE9bmV4dXNnZWFyLnN0b3JlIiwieF9jdXN0b21lciI6ImVsZW5hQG
+	5leHVzZ2Vhci5zdG9yZSJ9
+X-Hostinger-Mail-Id: 23fca955fd4511f191a1bc24118fd0c1
+Received: from smtp.hostinger.com (157.173.214.74)
+  by smtp.hostinger.com (KumoMTA 172.65.255.143) 
+  with ESMTPSA (TLSv1_3:TLS13_AES_256_GCM_SHA384)  id 23fca955fd4511f191a1bc24118fd0c1 for <linux-bcachefs@vger.kernel.org>;
+  Mon, 21 Dec 2026 13:48:02 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=nexusgear.store;
+	s=hostingermail-a; t=1797860882;
 	h=from:from:reply-to:subject:subject:date:date:message-id:message-id:
 	 to:to:cc:mime-version:mime-version:content-type:content-type:
-	 content-transfer-encoding:content-transfer-encoding:
-	 in-reply-to:in-reply-to:references:references;
-	bh=74maFeUyufhVJWWR+JBqLvyWScfqP2ULIMtk6Ih9xF4=;
-	b=PtDT8ACBPaWHVQ6JS8Tfz7TGtOotwP7OYrO0IK12V/Z/H+xwf0xxjIsbx9Dr7F+Oj1Lzst
-	4W85NelNJvwxh4xCPqzS6N2ec7NQsIdqQiv00nCQl+tU1PdIzPiTqxcWVEBDup1tSgnSkB
-	ne8LbO2hjODO7xe35Hbu92KeN4tMlwxOnlHCF/pF1mcbOhUi0EtqPN33498W2W0wirlQHG
-	/3maCG4EXBzCQcvH8RkR4nQoUGgfHcymaaAgkmW+ceXZ9hnKcwteTZU/FWFRWaeaauddLU
-	9dHDkkmZrRWKKEmx3bpqq5l3YdmQAgC+up1j+aamULm1M8Bi6tp3s01FC03Ttg==
-X-CM-Analysis: v=2.4 cv=PJpd+uqC c=1 sm=1 tr=0 ts=6b258bd6 a=wtleEq5BSjpkourmtxrmmA==:617 a=xqWC_Br6kY4A:10 a=IkcTkHD0fZMA:10 a=pUM-KoujPXoA:10 a=Ga1jfUhhnbayNjzZ4ucA:9 a=QEXdDO2ut3YA:10 a=RADZSm3owst0GkL05-i7:22
-X-AuthUser: ferdinand@thinkseo.io
-X-CM-Envelope: MS4xfHXTwgPyPcFy2+zo6VLh1oMAuVocAZZt4xDsxdFERCSmcifP+x/VB3KIOP8RPPHEfoPiNZoRYvkUWBVxqywBzR3jvDgvEs569cn8LOmt/jVr546W1vQ9 M5DrRlF3Mu8Gjf0OrFfjf1BIQs98GlU9Pce4kMdOZK4t7LM7F8TMTBr20lKuNAEZIeAmE6I4LP/Ihw9wfbRYI78OsOPDywpyTmj12ClaTqJMoxt8fTJwWNN6 FGYBd2iuVhs+vb3Z+JcUPA==
-Received: from thinkseo.io ([2a02:4780:8:1075:0:3533:8078:1])
+	 content-transfer-encoding:content-transfer-encoding;
+	bh=pGAq6OdGyxo9EoHel7recHmBKjxtl+MoxbpzEPNoiuA=;
+	b=eI5jJzgByj9mon5b2eZwVXJfJFVEeANwhxZey7KIeDFcB8RpgbxMhQi8oCwga9fF0/+YkX
+	niu03eyJfNCySykvbqoSaG87mIqF3LRzhYqTSi0LpGicHxnE2xP7Y1CX7VwYk8kyGdXQob
+	dgVcq0VhVg44a24HfLNX8rY5TexMX2ik8x8SXoYdNsifokEO0S9N6J+5+H0HXBUlMw6ax6
+	3DWTDxsedoIb3LD05KbzSZ8+i0KDEdgVKUHvObK4AOCW0djVfH58/irx0aYgcDiVXYkLee
+	+PI/Dk3dYxXhJimR2hgvbrUzWnt5VY7mEv0hrzfgTcgC8GF4KAvn3TT8FcIk2A==
+X-CM-Analysis: v=2.4 cv=UdEDS7SN c=1 sm=1 tr=0 ts=6b292e12 a=TtGIKPysL77gqJQJ0e84vw==:117 a=TtGIKPysL77gqJQJ0e84vw==:17 a=IkcTkHD0fZMA:10 a=MKtGQD3n3ToA:10 a=1oJP67jkp3AA:10 a=pUM-KoujPXoA:10 a=FoDdMNdIs_lZnOtG544A:9 a=QEXdDO2ut3YA:10 a=8dAQxJnoOW4F4MkB_T0P:22 a=NWVoK91CQySWRX1oVYDe:22
+X-CM-Envelope: MS4xfDkPGxyGBgPEcIh9+Zw4DPo1mEcQMRIQAwNB5n+JD/y2T9FQOvc16ZmZUNWHnqdVdW1OSC33LNv5shdauMi3CF3dmKof4kEnWhjjP4lTt3cvI/UJZeHh Bitqx7sh5/CuT+b6FDEStoeBf2IUxFoRKa3bhcZmTh4EkjCKfWU6WJVcUcQou4/LFlpgDq7clcJyHs6It7l4TUIsddMCt/P8+CE=
+X-AuthUser: elena@nexusgear.store
+Received: from nexusgear.store ([157.173.214.74])
 	by smtp.hostinger.com with ESMTPSA
-	id CJR8KNaLJWstSDUABx3Hxg
-	(envelope-from <ferdinand@thinkseo.io>)
-	for <linux-bcachefs@vger.kernel.org>; Fri, 18 Dec 2026 19:39:02 +0000
-Date: Sat, 19 Dec 2026 00:39:02 +0500
-From: "Ferdinand" <ferdinand@thinkseo.io>
+	id wDwCCxEuKWu4OCIAuhox3Q:T2
+	(envelope-from <elena@nexusgear.store>)
+	for <linux-bcachefs@vger.kernel.org>; Mon, 21 Dec 2026 13:48:01 +0000
+Date: Mon, 21 Dec 2026 18:48:00 +0500
+From: "Elena" <elena@nexusgear.store>
 To: <linux-bcachefs@vger.kernel.org>
-Subject: Re: Backlinks that fit your business
-Message-ID: <10c462497dce38e4ce220ffe@thinkseo.io>
+Subject: Planning publisher placements for your service pages?
+Message-ID: <84c828842593976ba8d563a4@nexusgear.store>
 X-Mailing-List: linux-bcachefs@vger.kernel.org
 List-Id: <linux-bcachefs.vger.kernel.org>
 List-Post: <mailto:linux-bcachefs@vger.kernel.org>
@@ -100,7 +99,12 @@ Precedence: list
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
 Content-Transfer-Encoding: 8bit
-In-Reply-To: <aa1587d583626a930569f6e7@thinkseo.io>
-References: <aa1587d583626a930569f6e7@thinkseo.io>
 
-Greetings, a quick follow-up on my message from a few days ago. Are new backlinks on your list for this quarter?
+Good day,
+
+My name is Elena from Nexusgear Store. We provide link building services tailored to specific requirements.
+
+Could you share what your current link building needs are regarding niche, volume and budget range?
+
+Talk soon,
+Elena
